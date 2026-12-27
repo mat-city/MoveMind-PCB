@@ -1,0 +1,60 @@
+{
+  "board": "/Users/i588386/Documents/UbiCom/SipNudge_KiCad/MoveMind_2842312.kicad_pcb",
+  "timestamp": "2026-12-20T23:50:27",
+  "total_violations": 2,
+  "violation_counts": {
+    "lib_footprint_mismatch": 2
+  },
+  "severity_counts": {
+    "error": 0,
+    "warning": 2,
+    "info": 0
+  },
+  "category_counts": {
+    "violations": 2
+  },
+  "violations": [
+    {
+      "type": "lib_footprint_mismatch",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Footprint 'PinHeader_1x07_P2.54mm_Vertical' does not match copy in library 'Connector_PinHeader_2.54mm'",
+      "location": {
+        "x": 120.28,
+        "y": 102.88,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Footprint J1",
+          "uuid": "6f2690a9-58dd-44d0-9259-cc9b799ac076",
+          "pos": {
+            "x": 120.28,
+            "y": 102.88
+          }
+        }
+      ]
+    },
+    {
+      "type": "lib_footprint_mismatch",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Footprint 'PinHeader_1x07_P2.54mm_Vertical' does not match copy in library 'Connector_PinHeader_2.54mm'",
+      "location": {
+        "x": 135.52,
+        "y": 102.88,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Footprint J2",
+          "uuid": "9afe23c9-29ef-49e3-bbd9-fce713dca11e",
+          "pos": {
+            "x": 135.52,
+            "y": 102.88
+          }
+        }
+      ]
+    }
+  ]
+}
